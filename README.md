@@ -1,11 +1,11 @@
-# Align 🎉
+# align. 🎉
 
 **A platform that connects event organizers with the right service providers.**
 Organizers describe their event, browse approved providers and send them targeted requests. An AI service scores each provider for the event and explains why it was recommended.
 
-🔗 **Live demo:** https://eventsalign.vercel.app/
+🔗 **Live demo:** [eventsalign.vercel.app](https://eventsalign.vercel.app/) (interface in French)
 
-![Align – home page](docs/home.png)
+![align. – home page](docs/home.png)
 
 ## Features
 
@@ -15,7 +15,7 @@ Organizers describe their event, browse approved providers and send them targete
 - **Targeted requests:** organizers send requests to providers, who accept or decline them
 - **Explained recommendations:** a FastAPI service scores providers for each event and explains every recommendation
 
-![Align – recommendations](docs/recommendations.png)
+![align. – recommendations](docs/recommendations.png)
 
 ## Architecture
 
