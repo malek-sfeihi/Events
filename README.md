@@ -5,8 +5,6 @@ Organizers describe their event, browse approved providers and send them targete
 
 🔗 **Live demo:** [eventsalign.vercel.app](https://eventsalign.vercel.app/) (interface in French)
 
-![align. – home page](docs/home.png)
-
 ## Features
 
 - **Three roles:** organizer, service provider and admin, each with its own permissions
@@ -14,8 +12,6 @@ Organizers describe their event, browse approved providers and send them targete
 - **Approved providers only:** the admin validates provider profiles before they appear
 - **Targeted requests:** organizers send requests to providers, who accept or decline them
 - **Explained recommendations:** a FastAPI service scores providers for each event and explains every recommendation
-
-![align. – recommendations](docs/recommendations.png)
 
 ## Architecture
 
